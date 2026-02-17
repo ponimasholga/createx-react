@@ -1,0 +1,295 @@
+{
+  "common": {
+    "phone": "Телефон",
+    "email": "Email",
+    "address": "Адрес",
+    "call": "Телефон",
+    "schedule": "Расписание",
+    "see_on_the_map": "На карте",
+    "learn_more": "Узнать больше",
+    "call_us": "Позвоните нам",
+    "talk_to_us": "Свяжитесь с нами",
+    "all_projects": "Все проекты",
+    "copyright": "Все права защищены. Создано в Createx Studio.",
+    "attach_images": "Прикрепить изображения",
+    "buy": "Купить",
+    "in_cart": "В корзине",
+    "favorites_remove": "Удалить из избранного",
+    "favorites_add": "Добавить в избранное",
+    "categories": "Категории",
+    "all_news": "Все новости",
+    "checkout": "Перейти к оформлению",
+    "check_all": "Выбрать все",
+    "delete_selected": "Удалить выбранные",
+    "delete": "Удалить",
+    "empty_cart": "Корзина пуста",
+    "empty_cart_info": "Перейдите в каталог, чтобы добавить нужные товары",
+    "back_catalog": "Вернуться к покупкам",
+    "cart": "Корзина",
+    "total": "Итого",
+    "catalog": "Каталог",
+    "not_review": "Нет отзывов",
+    "review_one": "отзыв",
+    "review_many": "отзыва",
+    "cancel": "Отмена",
+    "deleted": "Удаляем"
+  },
+  "banner": {
+    "hero_banner": {
+      "learn_more_about_us": "Yзнать больше о нас",
+      "submit_request": "Отправить запрос"
+    }
+  },
+  "menu": {
+    "catalog": "Каталог",
+    "about": "О нас",
+    "services": "Услуги",
+    "projects": "Проекты",
+    "news": "Новости",
+    "contacts": "Контакты"
+  },
+  "header": {
+    "talk_to_us": "Свяжитесь с нами",
+    "call_us": "Позвоните нам"
+  },
+  "breadcrumbs": {
+    "home": "Главная",
+    "about": "О нас",
+    "contacts": "Контакты",
+    "news": "Новости",
+    "services": "Услуги",
+    "projects": "Проекты",
+    "interior-decoration": "interior-decoration",
+    "catalog": "Каталог"
+  },
+  "how_section": {
+    "title": "Вот как мы это делаем"
+  },
+  "main_page": {
+    "news_section": {
+      "title": "Последние новости",
+      "link_title": "Ознакомьтесь со всеми нашими новостными публикациями",
+      "link_label": "Посмотреть все новости"
+    },
+    "feedbackForm": "Быстрый способ обсудить детали"
+  },
+  "our_core": {
+    "title": "Наши основные ценности",
+    "description": "Наша миссия — установить самые высокие стандарты в сфере строительства."
+  },
+  "service": {
+    "our_services": "Наши услуги",
+    "services_description": "Createx Construction Bureau — строительный гигант с полным спектром строительных услуг.",
+    "learn_more": "Узнайте больше о наших услугах",
+    "view_services": "Посмотреть услуги"
+  },
+  "projects_section": {
+    "title": "Ознакомьтесь с нашими избранными проектами и узнайте больше о нашей работе",
+    "link_title": "Ознакомьтесь со всеми нашими работами",
+    "link_label": "Посмотреть портфолио"
+  },
+  "offices": {
+    "our_offices": "Наши офисы",
+    "our_offices_description": "Наша миссия — устанавливать самые высокие стандарты в строительной сфере"
+  },
+  "form": {
+    "title": {
+      "form_subscribe": "Подпишитесь на нашу рассылку",
+      "contacts_us_title": "Связаться с нами",
+      "contacts_us_description": "Пожалуйста, заполните форму. Подробная информация поможет нам сделать оптимальное предложение.",
+      "want_to_know_more": "Хотите узнать больше? Задайте нам вопрос:"
+    },
+    "success": {
+      "title": "Ваше сообщение успешно отправлено",
+      "message": "Администратор свяжится с Вами"
+    },
+    "errors": {
+
+    },
+    "name": "Имя",
+    "your_name": "Ваше Имя",
+    "phone": "Телефон",
+    "your_phone_number": "Ваш номер телефона",
+    "your_password": "Ваш пароль",
+    "password": "Пароль",
+    "email": "Email",
+    "your_working_email": "Ваш рабочий email",
+    "message": "Сообщение",
+    "your_message": "Ваше сообщение",
+    "viber": "Viber",
+    "send_request": "отправить",
+    "preferred_contact_method": "Предпочтительный способ связи",
+    "agree": "Я согласен получать сообщения от Createx Construction Bureau.",
+    "apply_now": "Подать заявку",
+    "apply": "Подать заявку",
+    "subscribe": "подписаться",
+    "send_cv": "отправить резюме",
+    "send": "отправить",
+    "buy": "Купить",
+    "in_cart": "В корзине",
+    "press_ctrl_enter": "Нажмите Ctrl+Enter для отправки",
+    "sending": "success",
+    "interested_in": "Меня интересует",
+    "close": "Закрыть",
+    "review_product": "Отзыв о товаре",
+    "advantages": "Достоинства",
+    "flaws": "Недостатки"
+  },
+  "subscribe": {
+    "subscribe_title": "Давайте оставаться на связи",
+    "subscribe_text": "*Подпишитесь на нашу рассылку, чтобы получать сообщения и ранние обновления от Createx Construction Bureau.",
+    "placeholder": "Ваш электронный адрес",
+    "button_text": "подписаться",
+    "success_message":  "Проверьте почту для подтверждения!",
+    "error_message": "Ошибка при подписке"
+  },
+  "footerMenu": {
+    "company": "Кто мы",
+    "experience": "Наш опыт",
+    "about": "О нас",
+    "careers": "Доступные позиции",
+    "contacts": "Контакты",
+    "services": "Услуги",
+    "projects": "Проекты",
+    "news": "Новости"
+  },
+  "project_page": {
+    "reviews_title": "Что говорят наши клиенты"
+  },
+  "facts-section": {
+    "title": "Немного фактов и цифр"
+  },
+  "detail-product": {
+    "favorites_remove": "Удалить из избранного",
+    "favorites_add": "Добавить в избранное",
+    "in_favorites": "В избранном",
+    "buy": "Купить",
+    "in_cart": "В корзине",
+    "description": "Описание",
+    "specifications": "Характеристики",
+    "products_from_the_collection": "Товары из коллекции",
+    "purchased_together": "Покупают вместе",
+    "similar": "Похожие",
+    "reviews": "Отзывы",
+    "catalog": "Каталог",
+    "no_image": "Нет изображения",
+    "available_for_order": "Доступно для заказа",
+    "psc": "шт.",
+    "not_review": "Нет отзывов",
+    "review_one": "отзыв",
+    "review_many": "отзыва"
+  },
+  "partners": {
+    "our_partners": "Наши партнеры",
+    "partners_description": "Нас поддерживают более 12 отраслевых организаций и медиа-партнеров."
+  },
+  "teams": {
+    "our_team_title": "Наша команда",
+    "our_team_description": "Люди — это сердце строительного бюро Createx",
+    "info": "Станьте частью лучшей команды на строительном рынке США.",
+    "info_link": "Вакантные должности"
+  },
+  "vacancies": {
+    "title": "Не нашли то, что искали?",
+    "text": "Отправьте свое резюме или подпишитесь на нашу рассылку, чтобы получать информацию о новых вакансиях."
+  },
+  "checkout": {
+    "heading": "Оформление заказа",
+    "recipient": "Получатель",
+    "our_order": "Ваш заказ",
+    "products": "Товары",
+    "total": "Итого",
+    "payment_method": "Способ оплаты",
+    "method_of_obtaining": "Способ получения",
+    "method_of_obtaining_text": "Выберите адрес доставки, пункт выдачи или магазин самовывоза",
+    "change": "Изменить",
+    "pcs": "шт."
+  },
+  "delivery": {
+    "title": "Где вы хотите забрать заказ?",
+    "text": "Выберите пункт выдачи на карте или воспользуйтесь поиском по названию улицы",
+    "address": "Адрес",
+    "phone": "Телефон",
+    "work_hours": "Режим работы",
+    "back": "Назад",
+    "select_this_point": "Выбрать этот пункт",
+    "search_placeholder": "Поиск пунктов...",
+    "delivery": "Доставка",
+    "pickup": "Самовывоз",
+    "title_delivery": "Куда доставить заказ?",
+    "text_delivery": "Домой, в офис или на дачу",
+    "locality": "Населённый пункт, улица и дом",
+    "private_house": "Частный дом",
+    "apartment": "Кв. или офис",
+    "floor": "Этаж",
+    "entrance": "Подъезд",
+    "availability_elevator": "Наличие лифта",
+    "elevator_yes": "No elevator",
+    "elevator_no": "Лифта нет"
+  },
+  "city_confirmation": {
+    "title": "Это ваш город?",
+    "success": "Да, верно",
+    "not_now": "Не сейчас",
+    "cancel": "Нет, выбрать другой"
+  },
+  "city_selector": {
+    "text": "Выбрать город",
+    "spin": "Определяем город..."
+  },
+  "city_modal": {
+    "text": "Выбрать город",
+    "search": "Определяем город..."
+  },
+  "auth": {
+    "auth_form_title": "Добро пожаловать!",
+    "auth_form_text": "Введите свои учетные данные для доступа к своему аккаунту.",
+    "reset_form_title": "Сбросить пароль",
+    "reset_form_text": "Введите свой адрес электронной почты, чтобы сбросить пароль.",
+    "create_form_title": "Зарегистрироваться!",
+    "create_form_text": "Создайте учетную запись, чтобы начать",
+    "register": "Регистрация",
+    "forgot_your_password": "Забыли пароль?"
+  },
+  "news": {
+    "no_category": "Нет категории"
+  },
+  "availability_modal": {
+    "availability_in_stores": "Наличие в магазинах",
+    "open": "Открыто",
+    "closed": "Закрыто",
+    "in_stock": "В наличии",
+    "book": "Забронировать",
+    "not_available_in_all": "Товар отсутствует во всех магазинах",
+    "not_available_in_shop": "Магазины, где товара нет в наличии",
+    "close": "Закрыть",
+    "info": "* Информация о наличии товара обновляется ежедневно.",
+    "info_more": "Рекомендуем уточнять наличие по телефону перед визитом."
+  },
+  "compare": {
+    "emptyTitle": "Нет продуктов для сравнения",
+    "title": "Сравнение товаров",
+    "delete_all": "Удалить весь список"
+  },
+  "review": {
+    "advantages": "Достоинства",
+    "flaws": "Недостатки",
+    "not_reviews": "Отзывов пока нет. Будьте первым!",
+    "write_review": "Написать отзыв",
+    "base_on": "На основе",
+    "rate_one": "оценки",
+    "rate_many": "оценок"
+  },
+  "catalog": {
+    "cheaper_first": "Сначала дешевле",
+    "more_expensive_at_first": "Сначала дороже",
+    "rating": "Рейтинг",
+    "recommended": "Рекомендуем",
+    "by_discount_amount": "По размеру скидки"
+  },
+  "image-upload": {
+    "add_photo": "Кликните чтобы добавить фото",
+    "added": "Добавлено",
+    "photo": "фото"
+  }
+}

@@ -1,0 +1,293 @@
+{
+  "common": {
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "call": "Call",
+    "schedule": "Schedule",
+    "see_on_the_map": "See on the map",
+    "learn_more": "Learn more",
+    "call_us": "Call us",
+    "talk_to_us": "Talk to us",
+    "all_projects": "All projects",
+    "copyright": "All rights reserved. Made with by Createx Studio",
+    "attach_images": "Attach images",
+    "buy": "Buy",
+    "in_cart": "In cart",
+    "favorites_remove": "Remove from favorites",
+    "favorites_add": "Add to favorites",
+    "categories": "Categories",
+    "all_news": "All news",
+    "checkout": "Proceed to checkout",
+    "check_all": "Select all",
+    "delete_selected": "Delete selected",
+    "delete": "Delete",
+    "empty_cart": "The cart is empty",
+    "empty_cart_info": "Go to the catalog to add the desired products",
+    "back_catalog": "Return to shopping",
+    "cart": "Cart",
+    "total": "Total",
+    "catalog": "Catalog",
+    "not_review": "No reviews",
+    "review_one": "review",
+    "review_many": "reviews",
+    "cancel": "Cancel",
+    "deleted": "Удаляем"
+  },
+  "banner": {
+    "hero_banner": {
+      "learn_more_about_us": "Learn more about us",
+      "submit_request": "Submit request"
+    }
+  },
+  "menu": {
+    "catalog": "Catalog",
+    "about": "About Us",
+    "services": "Services",
+    "projects": "Projects",
+    "news": "News",
+    "contacts": "Contacts"
+  },
+  "header": {
+    "talk_to_us": "Talk to us",
+    "call_us": "Call us"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "about": "About",
+    "contacts": "Contacts",
+    "news": "News",
+    "services": "Services",
+    "projects": "Projects",
+    "interior-decoration": "interior-decoration",
+    "catalog": "Catalog"
+  },
+  "how_section": {
+    "title": "That’s how we do it"
+  },
+  "main_page": {
+    "news_section": {
+      "title": "Recent news",
+      "link_title": "Explore all our news posts",
+      "link_label": "View all news"
+    },
+    "feedbackForm": "A quick way to discuss details"
+  },
+  "our_core": {
+    "title": "Our core values",
+    "description": "Our mission is to set the highest standards for construction sphere."
+  },
+  "service": {
+    "our_services": "Our services",
+    "services_description": "Createx Construction Bureau is a construction giant with a full range of construction services.",
+    "learn_more": "Learn more about our services",
+    "view_services": "View services"
+  },
+  "projects_section": {
+    "title": "Check out our featured projects and learn more about our work",
+    "link_title": "Check out all our work",
+    "link_label": "View portfolio"
+  },
+  "offices": {
+    "our_offices": "Our offices",
+    "our_offices_description": "Our mission is to set the highest standards for construction sphere."
+  },
+  "form": {
+    "title": {
+      "form_subscribe": "Subscribe to our newsletter",
+      "contacts_us_title": "Contacts us",
+      "contacts_us_description": "Please complete the form. Detailed information will help us to make a tuned offer.",
+      "want_to_know_more": "Want to know more? Ask us a question:"
+    },
+    "success": {
+      "title": "Ваше сообщение успешно отправлено",
+      "message": "Администратор свяжется с Вами"
+    },
+    "errors": {
+
+    },
+    "name": "Name",
+    "your_name": "Your name",
+    "phone": "Phone",
+    "your_phone_number": "Your phone number",
+    "your_password": "Your password",
+    "password": "Password",
+    "email": "Email",
+    "your_working_email": "Your working email",
+    "message": "Message",
+    "your_message": "Your message",
+    "viber": "Viber",
+    "send_request": "send request",
+    "preferred_contact_method": "Preferred contact method",
+    "agree": "I agree to receive communications from Createx Construction Bureau.",
+    "apply_now": "Apply now",
+    "apply": "Apply",
+    "subscribe": "subscribe",
+    "send_cv": "send cv",
+    "send": "send",
+    "press_ctrl_enter": "Press Ctrl+Enter to send",
+    "sending": "success",
+    "interested_in": "I am interested in",
+    "close": "Сlose",
+    "review_product": "Product Review",
+    "advantages": "Advantages",
+    "flaws": "Flaws"
+  },
+  "subscribe": {
+    "subscribe_title": "Let’s stay in touch",
+    "subscribe_text": "*Subscribe to our newsletter to receive communications and early updates from Createx Construction Bureau.",
+    "placeholder": "Your email address",
+    "button_text": "subscribe",
+    "success_message":  "Check your email for confirmation!",
+    "error_message": "Error while subscribing"
+  },
+  "footerMenu": {
+    "company": "Who we are",
+    "experience": "Our experience",
+    "about": "About Us",
+    "careers": "Available Positions",
+    "contacts": "Contacts",
+    "services": "Services",
+    "projects": "Project",
+    "news": "News"
+  },
+  "project_page": {
+    "reviews_title": "What our clients are saying"
+  },
+  "facts-section": {
+    "title": "Some facts and figures"
+  },
+  "detail-product": {
+    "favorites_remove": "Remove from favorites",
+    "favorites_add": "Add to favorites",
+    "in_favorites": "in favorites",
+    "buy": "Buy",
+    "in_cart": "In cart",
+    "description": "Description",
+    "specifications": "Specifications",
+    "products_from_the_collection": "Products from the collection",
+    "purchased_together": "Purchased together",
+    "similar": "Similar",
+    "reviews": "Reviews",
+    "catalog": "catalog",
+    "no_image": "No image",
+    "available_for_order": "Available for order",
+    "psc": "pcs.",
+    "not_review": "No reviews",
+    "review_one": "review",
+    "review_many": "reviews"
+  },
+  "partners": {
+    "our_partners": "Our partners",
+    "partners_description": "We are supported by 12+ industry bodies and media partners"
+  },
+  "teams": {
+    "our_team_title": "Our team",
+    "our_team_description": "People are at the heart of Createx Construction Bureau",
+    "info": "Become a part of the best team in the construction market of the USA.",
+    "info_link": "Available Positions"
+  },
+  "vacancies": {
+    "title": "Didn’t find what you were looking for?",
+    "text": "Send your CV or subscribe to our newsletter to receive information about new vacancies."
+  },
+  "checkout": {
+    "heading": "Checkout",
+    "recipient": "Recipient",
+    "our_order": "Your order",
+    "products": "Products",
+    "total": "Total",
+    "payment_method": "Payment method",
+    "method_of_obtaining": "Method of obtaining",
+    "method_of_obtaining_text": "Select a delivery address, pickup point, or pickup store",
+    "change": "Change",
+    "pcs": "pcs."
+  },
+  "delivery": {
+    "title": "Where would you like to pick up your order?",
+    "text": "Select a pickup point on the map or use the street name search",
+    "address": "Address",
+    "phone": "Phone",
+    "work_hours": "Operating mode",
+    "back": "Back",
+    "select_this_point": "Select this point",
+    "search_placeholder": "Searching for items...",
+    "delivery": "Delivery",
+    "pickup": "Pickup",
+    "title_delivery": "Where should I deliver my order?",
+    "text_delivery": "Home, office or country house",
+    "locality": "Locality, street and house",
+    "private_house": "Private house",
+    "apartment": "Apartment or office",
+    "floor": "Floor",
+    "entrance": "Entrance",
+    "availability_elevator": "Availability of an elevator",
+    "elevator_yes": "elevator",
+    "elevator_no": "no elevator"
+  },
+  "city_confirmation": {
+    "title": "Is this your city?",
+    "success": "Yes that's right",
+    "not_now": "Not now",
+    "cancel": "No, choose another one"
+  },
+  "city_selector": {
+    "text": "Select a city",
+    "spin": "We define the city..."
+  },
+  "city_modal": {
+    "text": "Select a city",
+    "search": "Find a city..."
+  },
+  "auth": {
+    "auth_form_title": "Welcome back!",
+    "auth_form_text": "Enter your Credentials to access your account",
+    "reset_form_title": "Reset password",
+    "reset_form_text": "Enter your email to reset password",
+    "create_form_title": "Create account!",
+    "create_form_text": "Create your account to get started",
+    "register": "Register",
+    "forgot_your_password": "Forgot your password?"
+  },
+  "news": {
+    "no_category": "No category"
+  },
+  "availability_modal": {
+    "availability_in_stores": "Availability in stores",
+    "open": "Open",
+    "closed": "Close",
+    "in_stock": "In stock",
+    "book": "Book now",
+    "not_available_in_all": "The product is not available in all stores",
+    "not_available_in_shop": "Stores where the product is out of stock",
+    "close": "Close",
+    "info": "* Product availability information is updated daily.",
+    "info_more": "We recommend confirming availability by phone before visiting."
+  },
+  "compare": {
+    "emptyTitle": "There are no products to compare.",
+    "title": "Product comparison",
+    "delete_all": "Delete the entire list"
+  },
+  "review": {
+    "advantages": "Advantages",
+    "flaws": "Flaws",
+    "not_reviews": "No reviews yet. Be the first!",
+    "write_review": "Write a review",
+    "base_on": "Based on",
+    "rate_one": "ratings",
+    "rate_many": "ratings"
+  },
+  "catalog": {
+    "cheaper_first": "Cheaper first",
+    "more_expensive_at_first": "More expensive first",
+    "rating": "Rating",
+    "recommended": "Recommended",
+    "by_discount_amount": "By discount amount"
+  },
+  "image-upload": {
+    "add_photo": "Click to add a photo",
+    "added": "added",
+    "photo": "photos"
+  }
+}

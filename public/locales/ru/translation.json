@@ -1,0 +1,98 @@
+{
+  "common": {
+    "phone": "Телефон",
+    "email": "Email",
+    "address": "Адрес",
+    "call": "Телефон",
+    "schedule": "Расписание",
+    "see_on_the_map": "На карте",
+    "learn_more": "Узнать больше",
+    "call_us": "Позвоните нам",
+    "talk_to_us": "Свяжитесь с нами",
+    "all_projects": "Все проекты"
+  },
+  "main_page": {
+    "news_section": {
+      "title": "Последние новости",
+      "link_title": "Ознакомьтесь со всеми нашими новостными публикациями",
+      "link_label": "Посмотреть все новости"
+    },
+    "projecs_section": {
+      "title": "Ознакомьтесь с нашими избранными проектами и узнайте больше о нашей работе",
+      "link_title": "Ознакомьтесь со всеми нашими работами",
+      "link_label": "Посмотреть портфолио"
+    }
+  },
+  "subscribe": {
+    "subscribe_title": "Давайте оставаться на связи",
+    "subscribe_text": "*Подпишитесь на нашу рассылку, чтобы получать сообщения и ранние обновления от Createx Construction Bureau.",
+    "placeholder": "Ваш электронный адрес",
+    "button_text": "подписаться"
+  },
+  "title": {
+    "feedbackForm": "Быстрый способ обсудить детали",
+    "our_offices": "Наши офисы",
+    "our_offices_description": "Наша миссия — устанавливать самые высокие стандарты в строительной сфере",
+    "contacts_us_title": "Связаться с нами",
+    "contacts_us_description": "Пожалуйста, заполните форму. Подробная информация поможет нам сделать оптимальное предложение.",
+    "our_core_values_title": "Наши основные ценности",
+    "our_team_title": "Наша команда",
+    "how": "Вот как мы это делаем",
+    "reviews_title": "Что говорят наши клиенты"
+  },
+  "description": {
+    "our_core_values_description": "Наша миссия — установить самые высокие стандарты в сфере строительства",
+    "our_team_description": "Люди — это сердце строительного бюро Createx"
+  },
+  "banner": {
+    "hero_banner": {
+      "learn_more_about_us": "Yзнать больше о нас",
+      "submit_request": "Отправить запрос"
+    }
+  },
+  "partners": {
+    "our_partners": "Наши партнеры",
+    "partners_description": "Нас поддерживают более 12 отраслевых организаций и медиа-партнеров."
+  },
+  "service": {
+    "our_services": "Наши услуги",
+    "services_description": "Createx Construction Bureau — строительный гигант с полным спектром строительных услуг.",
+    "learn_more": "Узнайте больше о наших услугах",
+    "view_services": "Посмотреть услуги"
+  },
+  "form_common": {
+    "name": "Имя",
+    "your_name": "Ваше Имя",
+    "phone": "Телефон",
+    "your_phone_number": "Ваш номер телефона",
+    "your_password": "Ваш пароль",
+    "password": "Пароль",
+    "email": "Email",
+    "your_working_email": "Ваш рабочий email",
+    "message": "Сообщение",
+    "your_message": "Ваше сообщение",
+    "viber": "Viber",
+    "send_request": "отправить",
+    "preferred_contact_method": "Предпочтительный способ связи",
+    "agree": "Я согласен получать сообщения от Createx Construction Bureau.",
+    "apply_now": "Подать заявку",
+    "subscribe": "подписаться",
+    "send_cv": "отправить резюме",
+    "send": "отправить"
+  },
+  "news": {
+    "no_category": "Нет категории"
+  },
+  "availability_modal": {
+    "availability_in_stores": "Наличие в магазинах",
+    "open": "Открыто",
+    "closed": "Закрыто",
+    "in_stock": "В наличии",
+    "book": "Забронировать",
+    "not_available_in_all": "Товар отсутствует во всех магазинах",
+    "not_available_in_shop": "Магазины, где товара нет в наличии",
+    "close": "Закрыть",
+    "info": "* Информация о наличии товара обновляется ежедневно.",
+    "info_more": "Рекомендуем уточнять наличие по телефону перед визитом."
+  }
+}

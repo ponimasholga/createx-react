@@ -1,0 +1,12 @@
+text
+node_modules
+.next
+out
+build
+dist
+.strapi
+.cache
+.coverage
+*.min.js
+*.min.css
+public

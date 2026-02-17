@@ -1,0 +1,102 @@
+{
+  "common": {
+    "phone": "Phone",
+    "email": "Email",
+    "address": "Address",
+    "call": "Call",
+    "schedule": "Schedule",
+    "see_on_the_map": "See on the map",
+    "learn_more": "Learn more",
+    "call_us": "Call us",
+    "talk_to_us": "Talk to us",
+    "all_projects": "All projects"
+  },
+  "our_core": {
+    "title": "Our core values",
+    "description": "Our mission is to set the highest standards for construction sphere."
+  },
+  "main_page": {
+    "news_section": {
+      "title": "Recent news",
+      "link_title": "Explore all our news posts",
+      "link_label": "View all news"
+    },
+    "projects_section": {
+      "title": "Browse our selected projects and learn more about our work",
+      "link_title": "Explore all our works",
+      "link_label": "View portfolio"
+    }
+  },
+  "subscribe": {
+    "subscribe_title": "Let’s stay in touch",
+    "subscribe_text": "*Subscribe to our newsletter to receive communications and early updates from Createx Construction Bureau.",
+    "placeholder": "Your email address",
+    "button_text": "subscribe"
+  },
+  "title": {
+    "feedbackForm": "A quick way to discuss details",
+    "our_offices": "Our offices",
+    "our_offices_description": "Our mission is to set the highest standards for construction sphere.",
+    "contacts_us_title": "Contacts us",
+    "contacts_us_description": "Please complete the form. Detailed information will help us to make a tuned offer.",
+    "our_core_values_title": "Our core values",
+    "our_team_title": "Our team",
+    "how": "That’s how we do it",
+    "reviews_title": "What our clients are saying"
+  },
+  "description": {
+    "our_core_values_description": "Our mission is to set the highest standards for construction sphere.",
+    "our_team_description": "People are at the heart of Createx Construction Bureau"
+  },
+  "banner": {
+    "hero_banner": {
+      "learn_more_about_us": "Learn more about us",
+      "submit_request": "Submit request"
+    }
+  },
+  "partners": {
+    "our_partners": "Our partners",
+    "partners_description": "We are supported by 12+ industry bodies and media partners"
+  },
+  "service": {
+    "our_services": "Our services",
+    "services_description": "Createx Construction Bureau is a construction giant with a full range of construction services.",
+    "learn_more": "Learn more about our services",
+    "view_services": "View services"
+  },
+  "form_common": {
+    "name": "Name",
+    "your_name": "Your name",
+    "phone": "Phone",
+    "your_phone_number": "Your phone number",
+    "your_password": "Your password",
+    "password": "Password",
+    "email": "Email",
+    "your_working_email": "Your working email",
+    "message": "Message",
+    "your_message": "Your message",
+    "viber": "Viber",
+    "send_request": "send request",
+    "preferred_contact_method": "Preferred contact method",
+    "agree": "I agree to receive communications from Createx Construction Bureau.",
+    "apply_now": "Apply now",
+    "subscribe": "subscribe",
+    "send_cv": "send cv",
+    "send": "send"
+  },
+  "news": {
+    "no_category": "No category"
+  },
+  "availability_modal": {
+    "availability_in_stores": "Availability in stores",
+    "open": "Open",
+    "closed": "Close",
+    "in_stock": "In stock",
+    "book": "Book now",
+    "not_available_in_all": "The product is not available in all stores",
+    "not_available_in_shop": "Stores where the product is out of stock",
+    "close": "Close",
+    "info": "* Product availability information is updated daily.",
+    "info_more": "We recommend confirming availability by phone before visiting."
+  }
+}
